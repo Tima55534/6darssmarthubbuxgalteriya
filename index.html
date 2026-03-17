@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buxgalteriya - BHMS</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="slides-container">
+        <!-- Slide 1: Intro & Plan -->
+        <div class="slide active" id="slide-1">
+            <div class="bg-shape bg-shape-1"></div>
+            <h1>1-BO'LIM<br>BUXGALTERIYA KIRISH</h1>
+            <h3 style="color: var(--primary-green); font-size: 2.2rem; margin: 30px 0 15px 0;">Reja:</h3>
+            <ul style="list-style: none; font-size: 1.8rem; color: #ccc; text-align: left; display: inline-block;">
+                <li>
+                    <strong style="color: var(--primary-green);">➜</strong> Ikki yoqlama yozuv (Pravodka)
+                </li>
+            </ul>
+        </div>
+
+        <!-- Slide 2: Ikki Yoqlama Yozuv Ta'rifi -->
+        <div class="slide" id="slide-2">
+            <div class="bg-shape bg-shape-2" style="top: -50px; left: -50px;"></div>
+            <h2 style="font-size: 2.2rem; max-width: 900px;">Buxgalteriyada ikki yoqlama yozuv</h2>
+            <div class="content-box">
+                <p class="definition" style="margin-bottom: 25px; font-size: 1.4rem;">
+                    — bu har bir xo‘jalik operatsiyasini kamida ikkita <span class="highlight">bog‘liq hisobvaraqda
+                        (schetda)</span> bir vaqtning o‘zida aks ettirish usulidir.
+                </p>
+                <div
+                    style="background: rgba(255,255,255,0.05); padding: 30px; border-radius: 15px; border-left: 5px solid var(--primary-green); margin-top: 30px;">
+                    <p style="color: #ccc; font-size: 1.3rem; line-height: 1.6; text-align: center;">
+                        Bunda bir schetning <strong style="color: var(--primary-green);">Debetida</strong>, ikkinchi
+                        schetning esa <strong style="color: var(--tech-green);">Kreditida</strong> bir xil summa
+                        yoziladi.
+                    </p>
+                </div>
+                <p
+                    style="margin-top: 25px; text-align: center; color: var(--primary-green); font-size: 1.1rem; font-style: italic;">
+                    💡 Ushbu tizim 21-sonli BHMS tomonidan tartibga solinadi.
+                </p>
+            </div>
+        </div>
+
+        <!-- Slide 3: Balans Nazorati -->
+        <div class="slide" id="slide-3">
+            <div class="bg-shape bg-shape-1" style="bottom: 50px; right: 50px;"></div>
+            <h2>Balans nazorati</h2>
+            <div class="content-box">
+                <p style="text-align: center; color: #ccc; margin-bottom: 30px; font-size: 1.25rem; line-height: 1.8;">
+                    Bu tizim balansning <span class="highlight">doimiy tengligini</span> ta’minlaydi.
+                </p>
+                <div
+                    style="background: rgba(255, 68, 68, 0.1); padding: 30px; border-radius: 15px; border-left: 5px solid #ff4444; margin-bottom: 25px; display: flex; align-items: flex-start; gap: 20px;">
+                    <div style="font-size: 3rem;">⚖️</div>
+                    <div>
+                        <strong style="color: #ff4444; font-size: 1.4rem; display: block; margin-bottom: 10px;">Xatoni
+                            topish:</strong>
+                        <p style="color: #ddd; font-size: 1.15rem; line-height: 1.6;">
+                            Agar siz bir tomonga <strong>1 000 so'm</strong> yozib, ikkinchi tomonga yozishni
+                            unutsangiz, balans chiqmaydi. Bu xatoni tez topishga yordam beradi.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Aktiv Shotlar -->
+        <div class="slide" id="slide-4">
+            <div class="bg-shape bg-shape-1" style="top: 0; right: 0;"></div>
+            <h2>Aktiv shotlar tartibi</h2>
+            <div class="content-box" style="padding: 20px;">
+                <p style="text-align: center; color: #ccc; margin-bottom: 20px; font-size: 1.2rem;">
+                    Aktivlar <span class="highlight">Debetda ko'payadi</span>, Kreditda kamayadi.
+                </p>
+
+                <!-- T-Shot Drawing -->
+                <div
+                    style="max-width: 500px; margin: 0 auto; border: 2px solid #555; background: rgba(0,0,0,0.2); border-radius: 10px; overflow: hidden;">
+                    <div
+                        style="text-align: center; padding: 10px; background: var(--primary-green); color: #000; font-weight: 800; font-size: 1.4rem; border-bottom: 2px solid #555;">
+                        AKTIV SHOT (Masalan: 5110)
+                    </div>
+                    <div style="display: flex; min-height: 200px;">
+                        <!-- Debit Side -->
+                        <div style="flex: 1; border-right: 2px solid #555; padding: 15px; position: relative;">
+                            <div
+                                style="color: var(--primary-green); font-weight: bold; font-size: 1.2rem; margin-bottom: 10px;">
+                                DEBET (Dt)</div>
+                            <div style="font-size: 2.5rem; color: var(--primary-green); opacity: 0.8;">➕</div>
+                            <p style="color: #fff; font-size: 1rem; margin-top: 10px;">Ko'payish (Kirim)</p>
+                            <div
+                                style="position: absolute; bottom: 10px; left: 15px; background: rgba(140, 198, 63, 0.2); padding: 5px 10px; border-radius: 5px; border: 1px solid var(--primary-green);">
+                                <small style="color: var(--primary-green);">Qoldiq (Saldoni)</small>
+                            </div>
+                        </div>
+                        <!-- Credit Side -->
+                        <div style="flex: 1; padding: 15px;">
+                            <div style="color: #ff4444; font-weight: bold; font-size: 1.2rem; margin-bottom: 10px;">
+                                KREDIT (Kt)</div>
+                            <div style="font-size: 2.5rem; color: #ff4444; opacity: 0.8;">➖</div>
+                            <p style="color: #fff; font-size: 1rem; margin-top: 10px;">Kamayish (Chiqim)</p>
+                        </div>
+                    </div>
+                </div>
+                <p style="margin-top: 20px; text-align: center; color: #aaa; font-size: 0.95rem;">
+                    * Pravotkada birinchi paydo bo'lganda <strong style="color: var(--primary-green);">Dt</strong>
+                    korinadi.
+                </p>
+            </div>
+        </div>
+
+        <!-- Slide 5: Passiv Shotlar -->
+        <div class="slide" id="slide-5">
+            <div class="bg-shape bg-shape-2" style="bottom: 0; left: 0;"></div>
+            <h2>Passiv shotlar tartibi</h2>
+            <div class="content-box" style="padding: 20px;">
+                <p style="text-align: center; color: #ccc; margin-bottom: 20px; font-size: 1.2rem;">
+                    Passivlar <span class="highlight" style="color: #ffcc00;">Kreditda ko'payadi</span>, Debetda
+                    kamayadi.
+                </p>
+
+                <!-- T-Shot Drawing -->
+                <div
+                    style="max-width: 500px; margin: 0 auto; border: 2px solid #555; background: rgba(0,0,0,0.2); border-radius: 10px; overflow: hidden;">
+                    <div
+                        style="text-align: center; padding: 10px; background: #ffcc00; color: #000; font-weight: 800; font-size: 1.4rem; border-bottom: 2px solid #555;">
+                        PASSIV SHOT (Masalan: 6010)
+                    </div>
+                    <div style="display: flex; min-height: 200px;">
+                        <!-- Debit Side -->
+                        <div style="flex: 1; border-right: 2px solid #555; padding: 15px;">
+                            <div style="color: #ff4444; font-weight: bold; font-size: 1.2rem; margin-bottom: 10px;">
+                                DEBET (Dt)</div>
+                            <div style="font-size: 2.5rem; color: #ff4444; opacity: 0.8;">➖</div>
+                            <p style="color: #fff; font-size: 1rem; margin-top: 10px;">Kamayish (Qarz yopilishi)</p>
+                        </div>
+                        <!-- Credit Side -->
+                        <div style="flex: 1; padding: 15px; position: relative;">
+                            <div style="color: #ffcc00; font-weight: bold; font-size: 1.2rem; margin-bottom: 10px;">
+                                KREDIT (Kt)</div>
+                            <div style="font-size: 2.5rem; color: #ffcc00; opacity: 0.8;">➕</div>
+                            <p style="color: #fff; font-size: 1rem; margin-top: 10px;">Ko'payish (Majburiyat)</p>
+                            <div
+                                style="position: absolute; bottom: 10px; right: 15px; background: rgba(255, 204, 0, 0.2); padding: 5px 10px; border-radius: 5px; border: 1px solid #ffcc00;">
+                                <small style="color: #ffcc00;">Qoldiq (Saldoni)</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <p style="margin-top: 20px; text-align: center; color: #aaa; font-size: 0.95rem;">
+                    * Pravotkada birinchi paydo bo'lganda <strong style="color: #ffcc00;">Kt</strong> da ko'rinadi.
+                </p>
+            </div>
+        </div>
+
+        <!-- Slide 6: Tranzit Shotlar -->
+        <div class="slide" id="slide-6">
+            <div class="bg-shape bg-shape-1" style="top: -50px; left: -50px; opacity: 0.3;"></div>
+            <h2>Tranzit shotlar tartibi</h2>
+            <div class="content-box" style="padding: 20px;">
+                <p style="text-align: center; color: #ccc; margin-bottom: 20px; font-size: 1.2rem;">
+                    Tranzit shotlar <span class="highlight" style="color: #ffcc00;">daromad va xarajatlarni</span>
+                    jamlaydi.
+                </p>
+
+                <!-- T-Shot Drawing -->
+                <div
+                    style="max-width: 500px; margin: 0 auto; border: 2px solid #555; background: rgba(0,0,0,0.2); border-radius: 10px; overflow: hidden;">
+                    <div
+                        style="text-align: center; padding: 10px; background: #ffcc00; color: #000; font-weight: 800; font-size: 1.4rem; border-bottom: 2px solid #555;">
+                        TRANZIT SHOT (9000 - 9900)
+                    </div>
+                    <div style="display: flex; min-height: 200px;">
+                        <!-- Debit Side -->
+                        <div style="flex: 1; border-right: 2px solid #555; padding: 15px;">
+                            <div style="color: #fff; font-weight: bold; font-size: 1.2rem; margin-bottom: 10px;">DEBET
+                                (Dt)
+                            </div>
+                            <div style="font-size: 2.5rem; color: #ff4444; opacity: 0.8;">📈</div>
+                            <p style="color: #ff4444; font-weight: bold; font-size: 1.1rem; margin-top: 10px;">
+                                XARAJATLAR
+                            </p>
+                            <small style="color: #aaa;">(Masalan: 9420)</small>
+                        </div>
+                        <!-- Credit Side -->
+                        <div style="flex: 1; padding: 15px;">
+                            <div style="color: #fff; font-weight: bold; font-size: 1.2rem; margin-bottom: 10px;">KREDIT
+                                (Kt)
+                            </div>
+                            <div style="font-size: 2.5rem; color: var(--tech-green); opacity: 0.8;">💰</div>
+                            <p
+                                style="color: var(--tech-green); font-weight: bold; font-size: 1.1rem; margin-top: 10px;">
+                                DAROMADLAR</p>
+                            <small style="color: #aaa;">(Masalan: 9010)</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    style="background: rgba(255, 204, 0, 0.1); padding: 15px; border-radius: 10px; border-left: 3px solid #ffcc00; margin-top: 25px; text-align: center;">
+                    <p style="color: #ddd; font-size: 1rem;">
+                        <strong style="color: #ffcc00;">Asosiy xususiyati:</strong> Ushbu shotlar davr oxirida
+                        <strong>9910</strong> shotiga yopiladi va <span class="highlight" style="color: #ffcc00;">qoldiq
+                            qolmaydi</span>.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Darsdan olingan natijalar -->
+        <div class="slide" id="slide-7">
+            <div class="bg-shape bg-shape-1" style="bottom: 50px; right: 50px;"></div>
+            <h2>📌 Darsdan olingan natijalar</h2>
+            <div class="content-box">
+                <div style="display: flex; flex-direction: column; gap: 15px; text-align: left;">
+                    <div
+                        style="background: rgba(255,255,255,0.03); padding: 15px; border-radius: 10px; border-left: 3px solid var(--primary-green);">
+                        <strong
+                            style="color: var(--primary-green); font-size: 1.2rem; display: block; margin-bottom: 5px;">Pravodka
+                            mohiyati</strong>
+                        <span style="color: #ccc; font-size: 1.05rem;">Har bir xo'jalik operatsiyasi kamida ikkita
+                            bog'liq shotda (Dt va Kt) bir vaqtda aks etishini o'rgandik.</span>
+                    </div>
+                    <div
+                        style="background: rgba(255,255,255,0.03); padding: 15px; border-radius: 10px; border-left: 3px solid var(--tech-green);">
+                        <strong
+                            style="color: var(--tech-green); font-size: 1.2rem; display: block; margin-bottom: 5px;">Balans
+                            nazorati</strong>
+                        <span style="color: #ccc; font-size: 1.05rem;">Ikki yoqlama yozuv balansning doimiy tengligini
+                            ta'minlashini va xatolarni tez topishga yordam berishini bildik.</span>
+                    </div>
+                    <div
+                        style="background: rgba(255,255,255,0.03); padding: 15px; border-radius: 10px; border-left: 3px solid #ffcc00;">
+                        <strong style="color: #ffcc00; font-size: 1.2rem; display: block; margin-bottom: 5px;">Shotlar
+                            bilan ishlash</strong>
+                        <span style="color: #ccc; font-size: 1.05rem;">Aktivlar Debetda, Passivlar Kreditda
+                            ko'payishini, Tranzit shotlar esa vaqtinchalik ekanligini tushunib oldik.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Conclusion -->
+        <div class="slide" id="slide-8">
+            <div class="bg-shape bg-shape-1" style="animation: pulse 3s infinite;"></div>
+            <div class="bg-shape bg-shape-2" style="animation: pulse 3s infinite reverse;"></div>
+
+            <h1
+                style="font-size: 5rem; text-align: center; line-height: 1.2; text-shadow: 0 0 20px rgba(140, 198, 63, 0.5);">
+                O'sishdan<br>
+                <span
+                    style="color: var(--primary-green); -webkit-text-fill-color: var(--primary-green);">To'xtamang!</span>
+                🚀
+            </h1>
+        </div>
+    </div>
+
+    <!-- Fireworks Canvas -->
+    <canvas id="fireworks"></canvas>
+
+    <!-- Controls -->
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="controls">
+        <div class="control-btn" onclick="prevSlide()">❮</div>
+        <div class="control-btn" onclick="nextSlide()">❯</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
